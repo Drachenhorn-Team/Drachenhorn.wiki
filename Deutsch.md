@@ -2,6 +2,6 @@
 
 ## Benutzer
 
-- [[Drucken/Exportieren von Charakterbögen|Printing]]
+- [[Drucken/Exportieren von Charakterbögen|de:Printing]]
 
 ## Entwickler
