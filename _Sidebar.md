@@ -1,4 +1,5 @@
 - [[Home|Home]]
 - [[English|English]]
+  - [[print/export Character-Sheet|en:Printing]]
 - [[Deutsch|Deutsch]]
   - [[Drucken/Exportieren von Charakterbögen|de:Printing]]
