@@ -3,3 +3,4 @@
   - [[print/export Character-Sheet|en:Printing]]
 - [[Deutsch|Deutsch]]
   - [[Drucken/Exportieren von Charakterbögen|de:Printing]]
+  - [[Formeln|de:Formula]]
