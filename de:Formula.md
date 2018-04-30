@@ -8,10 +8,20 @@ z.B.
 
 Mut (Key: MU): 12    ➡️   `[MU]`  -> 5
 
+## Konstanten
+
+Konstanten können einfach über Klartext angesprochen Werten.
+
+z.B.  pi ➡️ π
+
 ## Befehle
 
 | Befehl                     | Funktion                                      |
 |:--------------------------:|:--------------------------------------------- |
+| *Wert1*+*Wert2*            | Addiert *Wert1* und *Wert2*                   |
+| *Wert1*-*Wert2*            | Subtrahiert *Wert1* und *Wert2*               |
+| *Wert1*\**Wert2*           | Multipliziert *Wert1* und *Wert2*             |
+| *Wert1*/*Wert2*            | Dividiert *Wert1* und *Wert2*                 |
 | `Abs(*Wert*)`              | Betrag von *Wert*                             |
 | `Sin(*Wert*)`              | Sinus von *Wert*                              |
 | `Asin(*Wert*)`             | Arkussinus von *Wert*                         |
