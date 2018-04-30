@@ -1,5 +1,15 @@
 # Formeln
 
+## Variablen
+
+Variablen können über den jeweiligen Schlüssel (Key) angesprochen werden.
+
+z.B.
+
+Mut (Key: MU): 12    ➡️   `[MU]`  -> 5
+
+## Befehle
+
 | Befehl                     | Funktion                                      |
 |:--------------------------:|:--------------------------------------------- |
 | `Abs(*Wert*)`              | Betrag von *Wert*                             |
