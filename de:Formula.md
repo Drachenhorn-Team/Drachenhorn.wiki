@@ -1,0 +1,29 @@
+# Formeln
+
+| Befehl                   | Funktion                                      |
+|:------------------------:|:--------------------------------------------- |
+| Abs(*Wert*)              | Betrag von *Wert*                             |
+| Sin(*Wert*)              | Sinus von *Wert*                              |
+| Asin(*Wert*)             | Arkussinus von *Wert*                         |
+| Sinh(*Wert*)             | Berechnet den Sinus-Hyperbolicus von *Wert*   |
+| Cos(*Wert*)              | Cosinus von *Wert*                            |
+| Acos(*Wert*)             | Arkuskosinus von *Wert*                       |
+| Cosh(*Wert*)             | Berechnet den Cosinus-Hyperbolicus von *Wert* |
+| Tan(*Wert*)              | Tangens von *Wert*                            |
+| Atan(*Wert*)             | Arkustangens von *Wert*                       |
+| Tanh(*Wert*)             | Berechnet den Tangens-Hyperbolicus von *Wert* |
+| BigMul(*Wert1*,*Wert2*)  | Produkt zweier sehr großer Zahlen             |
+| Ceiling(*Wert*)          | *Wert* aufrunden                              |
+| Floor(*Wert*)            | *Wert* abrunden                               |
+| Round(*Wert*)            | Rundet *Wert* nach Rundungsregeln             |
+| Exp(*Wert*)              | e^*Wert*                                      |
+| Log(*Wert*)              | Natürlicher Logarithmus von *Wert*            |
+| Max(*Wert1*,*Wert2*)     | Gibt den größeren Wert der Werte zurück       |
+| Min(*Wert1*,*Wert2*)     | Gibt den kleineren Wert der Werte zurück      |
+| Pow(*Basis*, *Potenz*)   | Berechnet: *Basis*^*Potenz*                   |
+| Sign(*Wert*)             | Gibt das Vorzeichen der Zahl zurück (-1,0,1)  |
+| Sqrt(*Wert*)             | Berechnet die Quadratwurzel von *Wert*        |
+| Turncate(*Wert*)         | Gibt den ganzzahligen Teil von *Wert* zurück  |
+
+
+_Genauere Beschreibung: [hier](https://msdn.microsoft.com/de-de/library/system.math_methods(v=vs.110).aspx)_
