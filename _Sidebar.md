@@ -1,6 +1,7 @@
 - [[Home|Home]]
 - [[English|English]]
   - [[print/export Character-Sheet|en:Printing]]
+  - [[Formula|en:Formula]]
 - [[Deutsch|Deutsch]]
   - [[Drucken/Exportieren von Charakterbögen|de:Printing]]
   - [[Formeln|de:Formula]]
