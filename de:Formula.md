@@ -20,9 +20,9 @@ z.B.  pi ➡️ π
 
 | Befehl                     | Funktion                                              |
 |:--------------------------:|:----------------------------------------------------- |
-| random()                   | Erstellt eine Zufallszahl zwischen 0 und 1            |
-| random(*Wert1*)            | Erstellt eine Zufallszahl zwischen 0 und *Wert1*      |
-| random(*Wert1*, *Wert2*)   | Erstellt eine Zufallszahl zwischen *Wert1* und *Wert2*|
+| `random()`                 | Erstellt eine Zufallszahl zwischen 0 und 1            |
+| `random(*Wert1*)`          | Erstellt eine Zufallszahl zwischen 0 und *Wert1*      |
+| `random(*Wert1*, *Wert2*)` | Erstellt eine Zufallszahl zwischen *Wert1* und *Wert2*|
 
 ### Befehle aus NCalc
 
