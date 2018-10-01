@@ -16,6 +16,16 @@ z.B.  pi ➡️ π
 
 ## Befehle
 
+### Eigene Befehle
+
+| Befehl                     | Funktion                                              |
+|:--------------------------:|:----------------------------------------------------- |
+| random()                   | Erstellt eine Zufallszahl zwischen 0 und 1            |
+| random(*Wert1*)            | Erstellt eine Zufallszahl zwischen 0 und *Wert1*      |
+| random(*Wert1*, *Wert2*)   | Erstellt eine Zufallszahl zwischen *Wert1* und *Wert2*|
+
+### Befehle aus NCalc
+
 | Befehl                     | Funktion                                      |
 |:--------------------------:|:--------------------------------------------- |
 | *Wert1*+*Wert2*            | Addiert *Wert1* und *Wert2*                   |
