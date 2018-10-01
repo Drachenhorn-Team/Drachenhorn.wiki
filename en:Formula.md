@@ -16,6 +16,16 @@ eg.  pi ➡️ π
 
 ## Commands
 
+### Custom Commands
+
+| Befehl                       | Funktion                                              |
+|:----------------------------:|:----------------------------------------------------- |
+| `random()`                   | Creates a Random Value between 0 and 1                |
+| `random(*Value1*)`           | Creates a Random Value between 0 und *Value1*         |
+| `random(*Value1*, *Value2*)` | Creates a Random Value between *Value1* und *Value2*    |
+
+### NCalc Commands
+
 | Commands                     | Function                                      |
 |:----------------------------:|:--------------------------------------------- |
 | *Value1*+*Value2*            | Adds *Value1* and *Value2*                    |
